@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vehicle Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🚗 Vehicle Dashboard</h1>
+    <h3>Select Vehicle Type</h3>
+
+    <div class="vehicle-buttons">
+      <button id="carBtn" class="vehicle-btn car">Car</button>
+      <button id="motorcycleBtn" class="vehicle-btn motorcycle">Motorcycle</button>
+      <button id="truckBtn" class="vehicle-btn truck">Truck</button>
+    </div>
+
+    <div class="vehicle-info">
+      <h3>Vehicle Information</h3>
+      <div class="info-cards">
+        <div class="card"><p>TYPE</p><span id="vType">-</span></div>
+        <div class="card"><p>ENGINE</p><span id="vEngine">Stopped</span></div>
+        <div class="card"><p>SPEED (KM/H)</p><span id="vSpeed">0</span></div>
+        <div class="card"><p>FUEL (%)</p><span id="vFuel">100</span></div>
+        <div class="card"><p>DISTANCE (KM)</p><span id="vDistance">0.0</span></div>
+      </div>
+    </div>
+
+    
+    <div class="controls">
+      <button id="startEngineBtn" class="control start">🟢 Start Engine</button>
+      <button id="stopEngineBtn" class="control stop">🔴 Stop Engine</button>
+      <button id="accelerateBtn" class="control accelerate">🚀 Accelerate</button>
+      <button id="brakeBtn" class="control brake">🛑 Brake</button>
+      <button id="refuelBtn" class="control refuel">⛽ Refuel</button>
+      <button id="resetBtn" class="control reset">🔁 Reset</button>
+    </div>
+
+    <div class="log-box" id="logBox"></div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

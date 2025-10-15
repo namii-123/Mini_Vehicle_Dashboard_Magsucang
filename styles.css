@@ -1,0 +1,139 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f7f8fa;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 30px;
+}
+
+.container {
+  background: #fff;
+  width: 750px; 
+  padding: 30px 40px; 
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+
+h1 {
+  color: #333;
+  margin-bottom: 5px;
+}
+
+h3 {
+  margin: 10px 0;
+  color: #555;
+}
+
+.vehicle-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.vehicle-btn {
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.car { background: #6c63ff; }
+.motorcycle { background: #7b5cf4; }
+.truck { background: #4a47a3; }
+
+.vehicle-info {
+  background: #fafafa;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  padding: 10px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #777;
+}
+
+.card span {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: #333;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+.control {
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.accelerate { background: #c9670c; }
+.brake { background: #89d115; }
+.refuel { background: #ffc107; color: #333; }
+.reset { background: #007bff; }
+
+.control:hover {
+  transform: scale(1.05);
+}
+
+.log-box {
+  background: #fdfdfd;
+  height: 120px;
+  overflow-y: auto;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 15px;
+  font-size: 13px;
+  text-align: left;
+}
+
+.start {
+  background-color: #28a745; 
+  color: white;
+}
+
+.start:hover {
+  background-color: #218838;
+  transform: scale(1.05);
+}
+
+.stop {
+  background-color: #dc3545; 
+  color: white;
+}
+
+.stop:hover {
+  background-color: #c82333;
+  transform: scale(1.05);
+}
